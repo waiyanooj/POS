@@ -38,7 +38,7 @@ The project focuses on providing a smooth and secure experience for users while 
 
 Below is the system architecture diagram of the project.
 
-![Project Diagram](./project-diagram.png)
+![Project Diagram](./Project%20Flow/Project%20Diagram.drawio.svg)
 
 > The architecture follows the **Laravel MVC pattern**, where:
 >
@@ -81,63 +81,8 @@ The database structure is designed to:
 
 ---
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/watch-premium-pos.git
-```
-
-Move into the project folder:
-
-```bash
-cd watch-premium-pos
-```
-
-Install dependencies:
-
-```bash
-composer install
-```
-
-Copy environment file:
-
-```bash
-cp .env.example .env
-```
-
-Generate application key:
-
-```bash
-php artisan key:generate
-```
-
-Run migrations:
-
-```bash
-php artisan migrate
-```
-
-Start the development server:
-
-```bash
-php artisan serve
-```
-
----
-
-## Future Improvements
-
-* Sales analytics dashboard
-* Inventory alert system
-* Receipt printing feature
-* Advanced reporting system
-
----
-
 ## Author
 
-Developed by **[Your Name]**
+Developed by **[Wai Yan]**
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/waiyanooj
