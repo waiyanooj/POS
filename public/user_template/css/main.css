@@ -1,0 +1,2183 @@
+/* Logo font */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap');
+
+/* Text font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap');
+
+/* Detail Text font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap');
+
+
+/* Sweet Alert2 Customization */
+.swal2-popup {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 15px !important;
+    background: var(--nav-color);
+    color: #fff;
+}
+
+.swal2-title {
+    font-weight: 600 !important;
+}
+
+.swal2-html-container {
+    font-size: 14px !important;
+}
+
+/* Sweet Alert2 Customization */
+
+
+:root{
+    --body-color: #010817;
+    --sidebar-color: #0A192F;
+    --nav-color: #112240;
+}
+
+body{
+    background: var(--body-color);
+    margin: 0;
+    padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Start Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background: var(--body-color);
+    border-bottom: 2px solid var(--nav-color);
+    z-index: 10;
+}
+
+.header nav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 25%;
+    gap: 20px;
+}
+
+.logo img{
+    width: 40px;
+    height: 40px;
+}
+
+.logo h3{
+    color: white;
+        font-family: 'Science Gothic', sans-serif;
+        font-size: 20px;
+        font-weight: 300;
+}
+
+.section{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 60px;
+}
+
+.section .btn{
+    display: flex;
+    gap: 60px;
+}
+
+
+.section  a{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+}
+
+.cart{
+    height: 100%;
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+}
+
+.profile{
+    height: 100%;
+    width: 11%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.profile a{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.profile img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50px;
+    border: 2px solid var(--body-color);
+}
+
+/* End Header */
+
+/* Start Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      right: -400px; /* hidden */
+      width: 350px;
+      height: 100vh;
+      background: var(--sidebar-color);
+      box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+      transition: right 0.3s ease;
+      /* padding: 20px; */
+    }
+
+    .sidebar.active {
+      right: 0; /* show */
+    }
+
+    .sidebar h3 {
+      margin-top: 20px;
+      margin-left: 20px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      color: #fff;
+    }
+
+    .close-btn {
+      cursor: pointer;
+      color: #fff;
+      float: right;
+        margin: 20px;
+    }
+
+    .menu-icon{
+        height: 500px;
+    }
+
+    .menu-item {
+      /* margin: 15px 0; */
+      width: 100%;
+      cursor: pointer;
+    }
+
+    
+
+    .menu-item a{
+        text-decoration: none;
+        color: #fff;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        display: block;
+        border-bottom: 2px solid var(--body-color);
+        padding: 20px 20px;
+        display: flex;
+        gap: 15px;
+    }
+
+    .menu-item button{
+        color: #fff;
+        background: transparent;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        display: block;
+        border: none;
+        border-bottom: 2px solid var(--body-color);
+        padding: 20px 20px;
+        display: flex;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .menu-item button:hover{
+        background: var(--body-color);
+        transition: 0.5s;
+    }
+
+    .menu-item a:hover{
+        background: var(--body-color);
+        transition: 0.5s;
+    }
+
+    .menu-image{
+        height: 130px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .menu-image img{
+        width: 60px;
+        height: 60px;
+        border-radius: 50px;
+    }
+
+    .profile-img{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        font-family: 'Science Gothic', sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        color: #fff;
+        width: 100%;
+    }
+
+/* End Sidebar */
+
+.main-content{
+    margin-top: 50px;
+}
+
+/* Start Profile Section */
+
+.container-profile-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+.profile-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55%;
+    height: 400px;
+    gap: 60px;
+    background: var(--sidebar-color);
+    z-index: 1;
+}
+
+.con-color{
+    background: var(--nav-color);
+    position: absolute;
+    width: 16%;
+    height: 400px;
+    margin-right: 600px;
+    z-index: -1;
+}
+
+.icon-edit{
+    position: absolute;
+    height: 400px;
+    margin-left: 750px;
+}
+
+.icon-edit i{
+    margin-top: 20px;
+}
+
+.profile-box .user-info{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: -40px;
+    width: 300px;
+}
+
+.profile-box .user-info h2{
+    font-family: "Rubik", sans-serif;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+
+.profile-box .img img{
+    width: 250px;
+    margin-left: 0;
+    border: 2px solid var(--body-color);
+}
+
+.user-info .email{
+    display: flex;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    gap: 55px;
+    color: grey;
+}
+
+.user-info .phone{
+    display: flex;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    gap: 45px;
+    color: grey;
+}
+
+.user-info .address{
+    display: flex;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    gap: 30px;
+    color: grey;
+}
+
+.user-info .role{
+    display: flex;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    gap: 65px;
+    color: grey;
+}
+
+/* End Profile Section */
+
+/* Start Profile Edit Page */
+
+.profile-edit{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120vh;
+    width: 100%;
+}
+
+.profile-edit form{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-edit-box{
+    background: var(--sidebar-color);
+    border-radius: 10px;
+    width:  60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-box input{
+    padding-top: 10px;
+    padding-left: 20px;
+    width: 500px;
+    height: 30px;
+    background: var(--nav-color);
+    border-radius: 50px;
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.name-of-edit {
+    display: flex; 
+    flex-direction: column;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.email-of-edit{
+    display: flex; 
+    flex-direction: column;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.phone-of-edit{
+    display: flex; 
+    flex-direction: column;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.address-of-edit{
+    display: flex; 
+    flex-direction: column;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.password-of-edit{
+    display: flex;
+    width: 100%;
+    height: 30px;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.password-of-edit a{
+    color: #fff;
+    text-decoration: none;
+    background: var(--body-color);
+    width: 150px;
+    margin-left: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+
+.input input{
+    padding-left: 20px;
+    border: none;
+    width: 500px;
+    height: 40px;
+    background: var(--nav-color);
+    border-radius: 50px;
+    color: #fff;
+    font-family: "Rubik", sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+}
+
+.profile-img-preview{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+}
+
+.profile-img-preview img{
+    height: 150px;
+    width: 200px;
+}
+
+.profile-edit-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 60px;
+}
+
+.profile-edit-btn button{
+    border-radius: 50px;
+    width: 520px;
+    height: 40px;
+    color: #fff;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    background: var(--nav-color);
+}
+
+/* End Profile Edit Page */
+
+
+
+/* Start Home Section */
+.home{
+    display: flex;
+}
+
+
+
+#home{
+    height: 100vh;
+    scroll-margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: home 2s ease-out forwards;
+}
+
+@keyframes home {
+    0% { transform: translateY(30px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+.home-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    width: 40%;
+}
+
+.home-text .logo-text{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 30px;
+    font-weight: 100;
+    color: #fff;
+}
+
+.home-text p{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.logo-text img{
+    width: 50px;
+    height: 50px;
+}
+
+.home-text a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--nav-color);
+    width: 120px;
+    height: 30px;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Science Gothic', sans-serif;
+    transition: 2s ease-in-out;
+}
+
+.home-text a:hover{
+    background: #fff;
+    color: var(--nav-color);
+    transition: 1s;
+}
+
+.model{
+    scroll-margin-top: 60px;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    height: 90vh;
+    outline: none;
+}
+
+model-viewer {
+    scroll-margin-top: 60px;
+    width: 75vw;
+    height: 75vh;
+    border: none;
+    }
+
+model-viewer::part(default-progress-bar) {  /* Hide the progress bar */
+  display: none;
+}
+
+model-viewer:focus,
+model-viewer:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* End Home Section */
+
+
+/* Start Product section */
+#products{
+    height: 99vh;
+    scroll-margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    animation: product 3s ease-out forwards;
+}
+
+@keyframes product {
+    0% { transform: translateY(30px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+.title{
+    width: 100%;
+    text-align: center;
+}
+
+.title h2{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.title p{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 10px auto 0 auto;
+}
+
+.product-list{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    height: 450px;
+}
+
+.rolex{
+    background: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-box{
+    background: var(--nav-color);
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 370px;
+}
+
+.cart-icon{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 235px;
+    height: 60px;
+}
+
+.cart-icon a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+.product-box .product-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+}
+
+.product-text .product-name{
+    text-align: center;
+}
+
+.product-name h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+     margin: 10px 0;
+}
+
+
+.product-text h4{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding-left: 20px;
+    color: #fff;
+}
+
+.product-box img{
+    width: 100px;
+    height: 100px;
+}
+
+.product-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-btn a button{
+    background: var(--sidebar-color);
+    width: 80px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+}
+
+.product-btn button{
+    background: var(--body-color);
+     width: 80px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    border: none;
+    color: #fff;
+}
+
+.all-products a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--sidebar-color);
+    width: 200px;
+    height: 40px;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Science Gothic', sans-serif;
+    transition: 2s ease-in-out;
+}
+
+/* End Product section  */
+
+/* Start Footer Contact Section */
+
+#contact{
+    height: 100vh;
+    scroll-margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+    animation: contact 3s ease-out forwards;
+}
+
+@keyframes contact {
+    0% { transform: translateY(30px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+footer{
+    width: 100%;
+    background: var(--nav-color);
+}
+
+
+.footer-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-content h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #fff;
+    margin: 20px 0 10px 0;
+}
+
+.footer-content p{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.5;
+    max-width: 600px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-content .input-box{
+    display: flex;
+}
+
+.input-box input{
+    width: 300px;
+    height: 30px;
+    border: none;
+    border-radius: 50px;
+    outline: none;
+    padding: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.input-box button{
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 50px;
+    background: var(--nav-color);
+    color: #fff;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: -50px;
+}
+
+.socials{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.user-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.user-box .about{
+    width: 25%;
+    height: 250px;
+}
+
+.about h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.about p{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.user-box .shop-info{
+    width: 25%;
+    height: 250px;
+
+}
+
+.shop-info h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.shop-info .shop{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.shop-info .shop a{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+    text-decoration: none;
+}
+
+.user-box .user-info{
+    width: 25%;
+    height: 250px; 
+}
+
+.user-info h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.user-info .account{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.account a{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+    text-decoration: none;
+}
+
+.user-box .shop-detail{
+    width: 20%;
+    height: 250px;
+}
+
+.shop-detail h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.shop-detail p{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+}
+
+.shop-detail .img{
+    display: flex;
+    gap: 10px;
+}
+
+.shop-detail img{
+    width: 70px;
+    height: 40px;
+}
+
+.footer-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--body-color);
+    height: 100px;
+}
+
+.footer-bottom a{
+    color: #fff;
+    text-decoration: none;
+}
+
+
+/* End Footer Contact Section */
+
+hr{
+    width: 99.9%;
+}
+
+/* ///////////////////////////////////////////////// */
+/* List Page Start */
+
+.search-box {
+  position: relative;
+  width: 250px;
+}
+
+.search-box i {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: none;
+    border-radius: 50px;
+    background: var(--nav-color);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+}
+
+.container .container-text h2{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #fff;
+    padding: 20px;
+    margin-top: 80px;
+}
+
+.container-2{
+    max-width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 120px;
+    height: auto;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.container-box{
+    background: var(--nav-color);
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 370px;
+}
+
+.container-box .container-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+}
+
+.container-text .container-name{
+    text-align: center;
+}
+
+.container-name h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+     margin: 10px 0;
+}
+
+
+.container-text h4{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding-left: 20px;
+    color: #fff;
+}
+
+.container-box img{
+    width: 100px;
+    height: 100px;
+}
+
+.container-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-btn a{
+    background: var(--sidebar-color);
+    width: 80px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+}
+
+.container-btn .buy{
+    background: var(--body-color);
+}
+
+/* List Page End */
+
+
+/* //////////////////////////////////////// */
+/* details page start */
+
+.detail{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    height: 80vh;
+}
+
+.detail-box{
+    display: flex;
+    width: 70%;
+    height: 400px;
+    background: var(--sidebar-color);
+    z-index: 1;
+}
+
+.detail-mini{
+    background: url(../img/gold-watch-interior-close-up-geiqvfhk8ispw01j.jpg) no-repeat;
+    position: absolute;
+    width: 25%;
+    height: 400px;
+    margin-right: 690px;
+    z-index: -1;
+    background-size: cover;
+    background-position: center;
+}
+
+.detail-box .detail-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 250px;
+}
+
+.detail-box .detail-img img{
+    width: 250px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter:  blur(10px);
+}
+
+.detail-mini-2{
+    flex-direction: column;
+    justify-content: center;    
+}
+
+.detail-mini-2 h1{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+    margin-top: 50px;
+}
+
+.detail-mini-2 h3{
+    padding-left: 40px;
+    color: #fff;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 25px;
+}
+
+.detail-btn{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 40px;
+}
+
+.detail-btn a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 30px;
+    background: var(--body-color);
+    text-decoration: none;
+    color: #fff;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+}
+
+.detail-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 70px;
+    width: 450px;
+}
+
+.detail-logo h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.detail-logo img{
+    width: 30px;
+    height: 30px;
+}
+
+/* details page end */
+
+/* //////////////////////////////////////// */
+/* payment page start */
+
+.payment-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.payment-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 60%;
+    height: 530px;
+    background: var(--sidebar-color);
+    border-radius: 5px;
+}
+
+.payment-box h2{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #fff;
+    padding-left: 20px;
+}
+
+.payment-box .payment-acc{
+    display: flex;
+    gap: 30px;
+    padding-left: 20px;
+}
+
+.payment-acc .user, .payment-acc .acc-name{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.pay-info h3{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #fff;
+    padding-left: 20px;
+}
+
+
+.pay-info .data{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pay-info .user-info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .user-info input{
+    width: 230px;
+    height: 35px;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 50px;
+} */
+
+.username{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 320px;
+}
+
+.username input{
+    width: 230px;
+    height: 35px;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 50px;
+}
+
+.username span{
+    color: red;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.phone_number{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 320px;
+}
+
+.phone_number input{
+    width: 230px;
+    height: 35px;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 50px;
+}
+
+.phone_number span{
+    color: red;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.addressed{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 320px;
+}
+
+.addressed input{
+    width: 230px;
+    height: 35px;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 50px;
+}
+
+.addressed span{
+    color: red;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.pay-info .payment-method{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+.payment_select{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.payment_select span{
+    color: red;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.payslip{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+}
+
+.payslip span{
+    color: red;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-right: 80px;
+}
+
+.payment-method .payment_select select{
+    width: 400px;
+    height: 40px;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding: 8px 40px 8px 12px; /* 👉 right padding များစေ */
+    border-radius: 50px;
+    border: 1px solid #d1d5db;
+
+    background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center; /* 👉 ဘေးကနေ ဆုတ် */
+}
+
+.payment-method option{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding: 8px 12px;
+    height: 35px;
+}
+
+
+.payment-method input[type="file"]::file-selector-button {
+  background-color: #4f46e5; /* အပြာ */
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.payment-method input[type="file"] {
+  background-color: #f3f4f6;
+  border-radius: 50px;
+  width: 400px;
+  height: 40px;
+}
+
+.order-info{
+    display: flex;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding-left: 30px;  
+    color: #fff;
+}
+
+.order-code{
+    width: 46%;
+    padding-left: 10px;
+}
+
+.total-amount{
+    padding-left: 60px;
+}
+
+.buy-btn{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.buy-btn button{
+    width: 500px;
+    height: 40px;
+    border-radius: 50px;
+    background: var(--body-color);
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    transition: 1s ease-in-out;
+}
+
+.buy-btn button:hover{
+    transition: 1s ease-in-out;
+    background: var(--sidebar-color);
+}
+
+/* Payment Page End */
+
+
+/* ////////////////////////////////////////////////// */
+/* Order-list page */
+
+.order-list{
+    height: auto;
+    margin-top: 60px;
+    scroll-margin-top: 60px;
+}
+
+.order-box{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-list-box{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.order-list-box table{
+    width: 1000px;
+}
+
+.order-list-box table thead{
+    background: var(--nav-color);
+    display: flex;
+    width: 1100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-list-box tr th{
+    width: 330px;
+    text-align: start;
+    padding-left: 20px;
+    height: 40px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.order-list-box table tbody{
+    background-color: var(--sidebar-color);
+    width: 1100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-list-box tr td{
+    width: 330px;
+    height: 30px;
+    text-align: start;
+    padding-left: 20px;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+}
+
+
+/* End Order List Page */
+
+/* //////////////////////////////////////////////////// */
+/* Start Cart Page */
+
+
+
+.cart-section{
+    margin-top: 60px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+
+.cart-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 40%;
+    color: #fff;
+}
+
+.cart-container{
+    display: flex;
+    background: var(--sidebar-color);
+    width: 80%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    height: 50px;
+}
+
+.product-title-text{
+    width: 25%;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.cart-name{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.cart-price{
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.cart-quantity{
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-total{
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.cart-handle{
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 15px;
+}
+
+
+.cart-container-2{
+    display: flex;
+    background: var(--nav-color);
+    width: 80%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+ .product-title-text img{
+    width: 80px;
+}
+
+.quantity-btn{
+    display: flex;
+    gap: 0px;
+}
+
+.cart-quantity button{
+    background: var(--body-color);
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-handle button{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+
+.deli-box{
+    width: 100%;
+    height: 370px;
+}
+
+.deli-container{
+    background: var(--nav-color);
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    border-radius: 7px;
+}
+
+.deli{
+    width: 90%;
+    display: flex;
+    justify-content: end;
+    height: 100%;
+}
+
+.cart-title{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.deli-container h3{
+    padding-left: 20px;
+    display: flex;
+}
+
+.deli-container h3 .money{
+    width: 220px;
+    text-align: end;
+}
+
+.process-btn{
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.process-btn button{
+    width: 200px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--body-color);
+}
+
+
+.search-boxx input{
+    width: 300px;
+    height: 30px;
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background: transparent;
+    border: 2px solid var(--nav-color);
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.search-boxx button{
+    width: 50px;
+    height: 30px;
+    background: var(--nav-color);
+    border-radius: 20px;
+}
+
+.btn-btn{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-right: 20px;
+
+}
+
+.btn-btn button{
+    display: flex;
+    background: var(--nav-color);
+    border-radius: 50px;
+    border: 2px solid var(--body-color);
+    width: 150px;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    transition: 1s ease-in-out;
+    cursor: pointer;
+}
+
+.btn-btn button:hover{
+    transition: 1s ease-in-out;
+    background: var(--body-color);
+    border: 2px solid var(--nav-color);
+}
+
+.cart-detail{
+    position: absolute;
+    width: 1050px;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    height: 40px;
+}
+
+
+
+
+.nav-link.active {
+  color: #1c4386;
+  font-weight: 600;
+}
+
+/* underline animation */
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  /* background: #ff6f00; */
+}
+
+
+.user-product-comment{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    padding-left: 30px;
+    padding-bottom: 20px;
+    justify-content: center;
+    margin-left: 190px;
+}
+
+.user-product-comment h2{
+    color: #fff;
+    font-family: 'Science Gothic', sans-serif;
+}
+
+.user-comment-real-box{
+    display: flex;
+    width: 300px;
+    gap: 10px;
+}
+
+.user-comment-img img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.user-comment-name{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 18px;
+    color: #fff;
+}
+
+.user-comment-data{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.user-comment{
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+}
+
+
+/* Leave comment Box */
+
+
+
+.leave-comment-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.leave-comment-box textarea{
+    width: 100%;
+    max-width: 250px;
+    min-width: 250px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 50px;
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+    background: transparent;
+    border: 2px solid #112240;
+    color: #fff;
+}
+
+.leave-comment-box button{
+    width: 295px;
+    border-radius: 50px;
+    height: 35px;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    background: #112240;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+.user-created_at{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+    font-family: "Rubik", sans-serif;
+    font-size: 14px;
+    color: gray;
+    width: 230px;
+}
+
+.user-created_at button{
+    border: none;
+    background: transparent;
+}
+
+
+/* Start Password Change Page */
+
+.pass-change{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pass-change-box{
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    height: 350px;
+    background: var(--sidebar-color);
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.oldpass{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.newpass{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.confirmpass{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.pass-change-box .pass-title{
+    height: 35px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    width: 100%;
+}
+
+.pass-change-box input{
+    width: 400px;
+    height: 35px;
+    border-radius: 50px;
+    padding-left: 20px;
+    background: var(--nav-color);
+    color: #fff;
+}
+
+.pass-change-confirm button{
+    background: var(--nav-color);
+    border: none;
+    color: #fff;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    width: 300px;
+    height: 35px;
+    border-radius: 50px;
+}
+/* End Password Change Page */
+
+
+/* Start Rating Box */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rating-box {
+  background: #112240;
+  padding: 25px;
+  width: 500px;
+  text-align: center;
+  border-radius: 12px;
+  font-family: "Rubik", sans-serif;
+  font-weight: 500;
+}
+
+.logo-img-rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    gap: 10px;
+}
+
+.rating {
+  direction: rtl;
+  /* unicode-bidi: bidi-override; */
+}
+
+.rating input {
+  display: none;
+}
+
+.rating label {
+  font-size: 40px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+  color: gold;
+}
+
+.rating-btn-box {
+  margin-top: 15px;
+  padding: 8px 18px;
+  border: none;
+  background: var(--body-color);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Science Gothic', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.later {
+  margin-top: 12px;
+  background: none;
+  border: none;
+  color: #777;
+  cursor: pointer;
+}
+
+.close-rating-btn{
+    display: flex;
+    justify-content: end;
+    position: absolute;
+    width: 520px;
+    margin-top: -30px;
+}
+
+.close-btn button{
+    display: flex;
+    font-size: 20px;
+    height: 100%;
+}
+
+
+/* End Rating Box */
+
+/* User Contact */
+
+.contact-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px) ;
+    width: 100%;
+    height: 90vh;
+    font-family: 'Science Gothic', sans-serif;
+    margin-top: 70px;
+    }
+
+.contact-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--body-color);
+    width: 500px;
+    height: 400px;
+    border-radius: 20px;
+}
+
+.input-contact{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.input-contact input, .input-contact textarea{
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background: var(--nav-color);
+    color: #fff;
+}
+
+.input-contact button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 60%;
+    height: 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    background: var(--nav-color);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    color: #fff;
+}
+
+.headdd{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.headdd h2{
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.close-contact-btn{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}

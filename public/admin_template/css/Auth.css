@@ -1,0 +1,350 @@
+/* Logo font */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap');
+
+/* Google font */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: url(../img/Gemma_Blog_Featured_Image-10.webp) no-repeat center center/cover;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo{
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.logo img{
+    width: 50px;
+    height: 50px;
+    /* border-radius: 50%; */
+    margin-left: 60px;
+}
+
+.logo-text{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-top: -10px;
+}
+
+.logo-text h1{
+    color: white;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.logo-text p{
+    color: white;
+    font-size: 12px;
+    margin-top: -10px;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 90vh;
+   
+}
+
+.container-2{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    width: 50%;
+    height: 80%;
+    background: rgba(255, 255, 255, 0.3);
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+.input-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: -20px;
+
+}
+
+.input-box input{
+    width: 60%;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.input-box button{
+    width: 30%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 50px;
+    border: none;
+}
+
+.input-box a{
+    color: #000;
+    text-decoration: none;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.social-login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    width: 90%;
+}
+
+.google{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.google a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    color: black;
+    background: rgba(255, 255, 255, 0.5);
+    width: 50%;
+    border-radius: 10px;
+    padding: 10px 0;
+    font-family: "Rubik", sans-serif;
+}
+
+.github{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.github a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    color: black;
+    background: rgba(255, 255, 255, 0.5);
+    width: 50%;
+    border-radius: 10px;
+    padding: 10px 0;
+    font-family: "Rubik", sans-serif;
+}
+
+/* Start is for register */
+
+.container-1{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    width: 50%;
+    height: 90%;
+    background: rgba(255, 255, 255, 0.3);
+    text-align: center;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+.box-1{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: start;
+    gap: 20px;
+    justify-content: center;
+}
+
+.name-veli{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.name-veli span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.name-veli input{
+    width: 63%;
+}
+
+
+.phone-veli{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.phone-veli span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.phone-veli input{
+    width: 63%;
+}
+
+.email-veli{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.email-veli span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.email-veli input{
+    width: 63%;
+}
+
+.pass-veli{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.pass-veli span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.pass-veli input{
+    width: 63%;
+}
+
+.confirm-veli{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.confirm-veli span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.confirm-veli input{
+    width: 63%;
+}
+
+.box-2{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: start;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* End is for register */
+
+/* mobile */
+
+@media only screen and (max-width: 768px){
+    .container-2{
+        width: 80%;
+    }
+
+    .input-box input{
+        width: 80%;
+    }
+
+    .input-box button{
+        width: 50%;
+    }
+
+    .google a, .github a{
+        width: 70%;
+    }
+
+    /* Register */
+
+    .container-1{
+        width: 90%;
+        height: 80%;
+    }
+
+    .box-1, .box-2{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .logo{
+        display: flex;
+        justify-content: center;
+    }
+
+    .logo img{
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo-text h1{
+        margin-top: 15px;
+    }
+
+    .logo-text p{
+        display: none;
+    }
+
+}
